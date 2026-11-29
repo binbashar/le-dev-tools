@@ -7,8 +7,13 @@ All notable changes to this project will be documented in this file.
 
 
 
+<a name="v3.2.272"></a>
+## [v3.2.272] - 0001-01-01
+
+
+
 <a name="v3.2.271"></a>
-## [v3.2.271] - 0001-01-01
+## [v3.2.271] - 2026-11-22
 
 
 
@@ -20345,7 +20350,8 @@ All notable changes to this project will be documented in this file.
 - First.
 
 
-[Unreleased]: https://github.com/binbashar/bb-devops-dev-tools/compare/v3.2.271...HEAD
+[Unreleased]: https://github.com/binbashar/bb-devops-dev-tools/compare/v3.2.272...HEAD
+[v3.2.272]: https://github.com/binbashar/bb-devops-dev-tools/compare/v3.2.271...v3.2.272
 [v3.2.271]: https://github.com/binbashar/bb-devops-dev-tools/compare/v3.2.270...v3.2.271
 [v3.2.270]: https://github.com/binbashar/bb-devops-dev-tools/compare/v3.2.269...v3.2.270
 [v3.2.269]: https://github.com/binbashar/bb-devops-dev-tools/compare/v3.2.268...v3.2.269
